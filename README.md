@@ -1,6 +1,6 @@
 # MGL-Releases (Mongolo Games Launcher)
 
-Launcher Windows qui réunit les jeux Steam, Epic et GOG dans une seule bibliothèque.
+Launcher Windows qui réunit les jeux Steam, Epic, GOG et + dans une seule bibliothèque.
 
 - **Bibliothèque** : une seule fiche par jeu, même possédé sur plusieurs plateformes, et des jeux locaux ajoutés à la main.
 - **Magasin** : les prix de Steam et GOG côte à côte, et les jeux offerts par Epic.
