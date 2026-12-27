@@ -7,6 +7,6 @@ Launcher Windows qui réunit les jeux Steam, Epic et GOG dans une seule biblioth
 - **Statistiques** : temps de jeu, jeux les plus joués, genres et plateformes.
 - **Amis** : profils, avis, discussions et jeu en cours, dans un groupe sur invitation.
 
-## Installer
+## Installation
 
 Télécharger le [dernier installeur](https://github.com/maxime-foltz-dev/MGL-Releases/releases/latest) et le lancer. Les versions suivantes sont proposées directement dans l'application.
